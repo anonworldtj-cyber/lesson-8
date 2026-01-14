@@ -1,0 +1,55 @@
+$color-1: #24ab70;
+$color-2: #555555;
+$color-3: #fff;
+$color-4: #000;
+$color-5: #24AB700A;
+$color-6: #FAFAFA;
+$padding1: 30px 200px;
+$padding2: 20px 30px;
+$padding3: 10px 20px;
+$p-b: (
+    p-b1: 20px 40px,
+    p-b2: 20px 30px,
+    p-b3: 10px 20px,
+    p-b4: 10px 15px,
+);
+$sizes: (
+    s-1: 60px,
+    s-2: 24px,
+    s-3: 20px,
+    s-4: 18px,
+);
+* {
+    font-family: "Open Sans" sans-serif;
+}
+$displays: flex, inline-block, block, inline;
+$justifys: space-between, space-evenly, center, space-around, start;
+$aligns: start, end, center;
+@each $display in $displays {
+    .#{$display} {
+        display: $display;
+    } 
+}
+@each $justify in $justifys {
+    .#{$justify} {
+        justify-content: $justify;
+    } 
+}
+@each $align in $aligns {
+    .c#{$align} {
+        align-items: $align;
+    }  
+}
+@for $i from 1 through 10 {
+    .gap-#{$i} {
+        gap: $i * 10px;
+    }
+}
+@mixin button($pd) {
+    background-color: $color-1;
+    color: $color-3;
+    font-size: map-get($sizes , s-3);
+    border: none;
+    border-radius: 30px;
+    padding: $pd;
+}

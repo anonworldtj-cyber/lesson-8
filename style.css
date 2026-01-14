@@ -1,0 +1,91 @@
+* {
+  font-family: "Open Sans" sans-serif;
+}
+
+.flex {
+  display: flex;
+}
+
+.inline-block {
+  display: inline-block;
+}
+
+.block {
+  display: block;
+}
+
+.inline {
+  display: inline;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.space-evenly {
+  justify-content: space-evenly;
+}
+
+.center {
+  justify-content: center;
+}
+
+.space-around {
+  justify-content: space-around;
+}
+
+.start {
+  justify-content: start;
+}
+
+.cstart {
+  align-items: start;
+}
+
+.cend {
+  align-items: end;
+}
+
+.ccenter {
+  align-items: center;
+}
+
+.gap-1 {
+  gap: 10px;
+}
+
+.gap-2 {
+  gap: 20px;
+}
+
+.gap-3 {
+  gap: 30px;
+}
+
+.gap-4 {
+  gap: 40px;
+}
+
+.gap-5 {
+  gap: 50px;
+}
+
+.gap-6 {
+  gap: 60px;
+}
+
+.gap-7 {
+  gap: 70px;
+}
+
+.gap-8 {
+  gap: 80px;
+}
+
+.gap-9 {
+  gap: 90px;
+}
+
+.gap-10 {
+  gap: 100px;
+}/*# sourceMappingURL=style.css.map */
