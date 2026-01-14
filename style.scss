@@ -1,26 +1,26 @@
-$color-1: #24ab70;
-$color-2: #555555;
+$color-1: #A98C64;
+$color-2: #4D8F76;
 $color-3: #fff;
 $color-4: #000;
-$color-5: #24AB700A;
-$color-6: #FAFAFA;
-$padding1: 30px 200px;
+$color-5: #E2DDC0;
+$color-6: #DFCCB7;
+$color-8: #A2BE95;
+$color-9: #493E3E;
+$color-10: #F4EDDE;
+$color-11: #B89683;
+$padding1: 30px 150px;
 $padding2: 20px 30px;
 $padding3: 10px 20px;
-$p-b: (
-    p-b1: 20px 40px,
-    p-b2: 20px 30px,
-    p-b3: 10px 20px,
-    p-b4: 10px 15px,
-);
+$padding4: 15px 40px;
 $sizes: (
-    s-1: 60px,
+    s-1: 45px,
     s-2: 24px,
     s-3: 20px,
     s-4: 18px,
 );
 * {
-    font-family: "Open Sans" sans-serif;
+    font-family: "Open Sans", sans-serif;
+    margin: 0;
 }
 $displays: flex, inline-block, block, inline;
 $justifys: space-between, space-evenly, center, space-around, start;
@@ -52,4 +52,584 @@ $aligns: start, end, center;
     border: none;
     border-radius: 30px;
     padding: $pd;
+}
+.main1 {
+    background-color: $color-1;
+    padding: $padding1;
+    color: $color-3;
+    font-size: map-get($sizes, s-3 );
+    a {
+        text-decoration: none;
+        color: $color-3;
+        font-size: map-get($sizes, s-3 );
+        font-weight: bold;
+    }
+}
+header {
+    padding: $padding1;
+    font-weight: 500;
+}
+@mixin button($bg, $cl) {
+    background-color: $bg;
+    color: $cl;
+    padding: $padding4;
+    font-size: map-get($sizes, s-4);
+    border-radius: 15px;
+    margin: 20px 0;
+    border: none;
+}
+.main2 {
+    padding: $padding1;
+    position: relative;
+    z-index: 2;
+    h1 {
+        font-size: map-get($sizes, s-1);
+    }
+    .btn1 {
+        @include button($color-2, $color-3);
+    }
+    .btn2 {
+        @include button($color-3, $color-2);
+        border: 1.5px solid $color-2;
+    }
+}
+.main3 {
+    padding: $padding1;
+    position: relative;
+    top: -400px;
+    height: 100px;
+    .img1 {
+        position: relative;
+        left: 600px;
+        width: 200px;
+        height: 200px;
+    }
+    .img2 {
+        position: relative;
+        left: 700px;
+        top: -260px;
+        width: 200px;
+        height: 200px;
+    } 
+}
+.main4, .main5 {
+    padding: $padding1;
+    .right, .left {
+        h1 {
+            font-size: map-get($sizes, s-1 );
+        }
+        p {
+            font-size: map-get($sizes, s-3 );
+            margin: 30px 0;
+        }
+    }
+}
+.main6 {
+    padding: $padding1;
+    margin: $padding2;
+    border-radius: 10px;
+    background-color: $color-5;
+    .text2 {
+        margin: 10px 0;
+        button {
+            @include button($color-3, $color-4);
+            border-radius: 50px;
+        }
+        span {
+            background-color: $color-6;
+            padding: $padding3;
+            border-radius: 50%;
+        }
+        .btn3 {
+            @include button($color-2, $color-3);
+            border-radius: 50px;
+        }
+    }
+}
+.main7 {
+    padding: $padding1;
+    .top {
+        h1 {
+            font-size: map-get($sizes, s-1 );
+            .img3 {
+                span {
+                    color: $color-1;
+            }
+            }
+        }
+    }
+    h4 {
+        margin: 20px 0;
+        font-size: map-get($sizes, s-4 );
+    }
+    button {
+        @include button($color-3,$color-4);
+        border: 1.5px solid $color-1;
+        font-weight: 400;
+    }
+    .orange {
+        @include button($color-6, $color-4);
+    }
+    .bottom {
+        p {
+            width: 20%;
+        }
+        .n1 {
+            background-color: $color-6;
+            padding: $padding3;
+            border-radius: 50px;
+        }
+    }
+    .yellow {
+        margin: 20px 0;
+        p {
+            color: $color-1;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+    }
+}
+.main8 {
+    padding: $padding1;
+    button {
+        @include button($color-3, $color-4);
+        border: 1.5px solid $color-1;
+        border-radius: 50px;
+        font-weight: bold;
+    }
+    .week {
+        background-color: $color-6;
+        border: none;
+    }
+}
+.main9 {
+    padding: $padding1;
+    font-weight: bold;
+    .food {
+        color: $color-1;
+        margin: 10px 0;
+    }
+}
+.main10 {
+    padding: $padding2;
+    margin: $padding2;
+    border-radius: 0 0 15px 15px;
+    background-color: $color-8;
+    color: $color-3;
+    button {
+        @include button($color-2, $color-3);
+    }
+}
+.main11 {
+    padding: $padding1;
+    h1 {
+        margin: 20px 0;
+        font-size: map-get($sizes, s-1);
+    }
+    .boxes {
+        flex-wrap: wrap;
+        .box {
+            width: 30%;
+            img {
+                margin: 10px 0;
+            }
+            h4 {
+                margin: 10px 0;
+            }
+        }
+    }
+}
+.main12 {
+    padding: $padding1;
+    .left {
+        h1 {
+            font-size: map-get($sizes, s-2);
+            color: $color-2;
+            margin: 20px 0;
+        }
+        p {
+            font-size: map-get($sizes, s-3 );
+            margin: 20px 0;
+        }
+    }
+}
+.main13 {
+    background-color: $color-10;
+    padding: $padding3;
+    margin: $padding1;
+    border-radius: 20px;
+    img {
+        width: 750px;
+        height: 500px;
+    }
+    .top {
+        width: 38%;
+        p {
+            margin: 20px 0;
+        }
+    }
+    .btn4 {
+        @include button($color-10, $color-9);
+        border: 2px solid #4D8F76;
+        border-radius: 50px;
+        font-weight: bold;
+        width: 100%;
+    }
+    .btn5 {
+        @include button($color-10, $color-9);
+        border: 2px solid #4D8F76;
+        border-radius: 50px;
+        font-weight: bold;
+        width: 100%;
+    }
+    .btn6 {
+        @include button($color-10, $color-9);
+        border: 2px solid #4D8F76;
+        border-radius: 50px;
+        font-weight: bold;
+        width: 100%;
+    }
+    .btn7 {
+        @include button($color-10, $color-9);
+        border: 2px solid #4D8F76;
+        border-radius: 50px;
+        width: 100%;
+        font-weight: bold;
+    }
+    p {
+        margin: 10px 0;
+    }
+    .btn8 {
+        @include button($color-2, $color-3);
+        width: 100%;
+        border-radius: 50px;
+    }
+}
+.main14 {
+    padding: $padding1;
+    button {
+        @include button($color-10, $color-4);
+        border-radius: 50px;
+        border: 2px solid $color-10;
+    }
+    .pay {
+        background-color: $color-6;
+        border: none;
+    }
+    h1 {
+        font-size: map-get($sizes, s-1 );
+    }
+    .box {
+        border-radius: 15px;
+        border: 2px solid $color-6;
+        padding: $padding3;
+        margin-bottom: 10px;
+    }
+}
+.main15 {
+    margin: $padding2;
+    padding: $padding2;
+    background-color: $color-8;
+    color: $color-3;
+    border-radius: 15px;   
+    height: 410px;
+    h1 {
+        font-size: map-get($sizes, s-1 );
+    }
+    .inputs {
+        margin: 20px 0;
+        input {
+            padding: $padding4;
+            width: 50%;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+        }
+    }
+    button {
+        @include button($color-2, $color-3);
+        border-radius: 50px;
+        width: 100%;
+    }
+    img {
+        width: 400px;
+        height: 500px;
+        position: relative;
+        top: -70px;
+    }
+}
+.main16 {
+    padding: $padding1;
+    h1 {
+        font-size: map-get($sizes, s-1);
+        margin: 10px 0;
+    }
+    button {
+        @include button($color-2, $color-3);
+        margin: 10px 0;
+    }
+}
+
+.main17 {
+    padding: $padding2;
+    margin: $padding2;
+    background-color: $color-11;
+    color: $color-3;
+    border-radius: 10px;
+    h1 {
+        font-size: map-get($sizes, s-1 );
+    }
+    .right {
+        input {
+            padding: $padding4;
+            height: 20px;
+            width: 100%;
+            border-radius: 50px;
+            border: none;
+            outline: none;
+        }
+        button {
+            @include button($color-2, $color-3);
+            border-radius: 50px;
+        }
+    }
+}
+footer {
+    padding: $padding2;
+    p {
+        font-size: map-get($sizes,s-3 );
+        margin: 10px 0;
+    }
+    img {
+        width: 400px;
+        height: 80px;
+        padding: $padding4;
+    }
+}
+.menu {
+    display: none;
+}
+
+
+
+
+@media(max-width: 800px) {
+$pad1: 20px 30px;
+$pad2: 10px 20px;
+$pad3: 5px 10px;
+$pad4: 15px 30px;
+$fonts: (
+    f-1: 25px,
+    f-2: 20px,
+    f-3: 18px,
+    f-4: 14px,
+);
+    .main1 {
+        padding: $pad1;
+        a {
+            display: none;
+        }
+    }
+    header {
+        padding: $pad1;
+        .text1, .right {
+            display: none;
+        }
+        .menu {
+            display: block;
+        }
+    }
+    .main2 {
+        padding: $pad1;
+        flex-direction: column;
+        h1 {
+            font-size: map-get($fonts, f-1);
+        }
+        .btn1 {
+            padding: $pad4;
+            font-size: map-get($fonts, f-3 );
+        }
+        img {
+            width: 350px;
+            height: 350px;
+        }
+    }
+    .main3 {
+        display: none;
+    }
+    .main4 {
+        padding: $pad1;
+        flex-direction: column;
+        h1 {
+            text-align: center;
+            font-size: map-get($fonts, f-1);
+        }
+    }
+    .main5 {
+        flex-direction: column;
+        padding: $pad1;
+        h1 {
+            text-align: center;
+            font-size: map-get($fonts, f-1);
+        }
+    }
+    .main6 {
+        flex-direction: column;
+        padding: $pad1;
+        .text2 {
+            flex-direction: column;
+        }
+    }
+    .main7 {
+        padding: $pad1;
+        .top {
+            flex-direction: column;
+            text-align: center;
+            h1 {
+                font-size: map-get($fonts, f-1);
+            }
+        }
+        .buttons {
+            flex-wrap: wrap;
+            .none {
+                display: none;
+            }
+        }
+        .bottom {
+            justify-content: space-between;
+            p {
+                width: 80%;
+            }
+        }
+    }
+    .yellow {
+        text-align: center;
+    }
+    .main8 {
+        flex-direction: column;
+        padding: $pad1;
+    }
+    .main9 {
+        padding: $pad1;
+        flex-wrap: wrap;
+        .box {
+            width: 40%;
+            img {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    }
+    .main10 {
+        padding: $pad1;
+        margin: $pad1;
+        flex-direction: column;
+        text-align: center;
+        .right {
+            flex-direction: column;
+            align-items: center;
+            justify-items: center;
+        }
+        h1 {
+            font-size: map-get($fonts, f-1);
+            margin: 10px 0;
+        }
+    }
+    .main11 {
+        flex-wrap: wrap;
+        padding: $pad1;
+        .boxes {
+            flex-direction: column;
+            .box {
+                width: 100%;
+            }
+        }
+    }
+    .main12 {
+        padding: $pad1;
+        flex-direction: column;
+    }
+    .main13 {
+        margin: $pad1;
+        padding: $pad2;
+        .top {
+            width: 100%;
+            text-align: center;
+        }
+        .map {
+            flex-direction: column;
+            img {
+                width: 330px;
+                height: 300px;
+            }
+        }
+    }
+    .main14 {
+        padding: $pad1;
+        flex-wrap: wrap;
+        .buttons {
+            flex-direction: column;
+            flex-wrap: wrap;
+            button {
+                margin: 10px 0;
+            }
+        }
+    }
+    .main15 {
+        padding: $pad2;
+        margin: $pad1;
+        height: 715px;
+        flex-direction: column;
+        .inputs {
+            flex-direction: column;
+            width: 100%;
+            input {
+                padding: $pad2;
+                width: 85%;
+            }
+        }
+        img {
+            width: 300px;
+            height: 280px;
+            left:10px;
+            top: 10px;
+        }
+    }
+    .main16 {
+        padding: $pad1;
+        button {
+            width: 100%;
+        }
+    }
+    .main17 {
+        flex-direction: column;
+        h1 {
+            font-size: map-get($fonts, f-1);
+            margin: 10px 0;
+        }
+        .right {
+            flex-wrap: wrap;
+            margin-top: 20px;
+            button {
+                width: 100%;
+            }
+        }
+        .email {
+            display: none;
+        }
+    }
+    footer {
+        padding: $pad1;
+        flex-direction: column;
+        .top {
+            flex-direction: column;
+            text-align: center;
+        }
+        p {
+            text-align: justify;
+        }
+        .card {
+            flex-direction: column-reverse;
+        }
+    }
 }
